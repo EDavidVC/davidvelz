@@ -7,3 +7,4 @@
 h1,h2{line-height:1.1}
 a{color:var(--forest)}
 .section ul{padding-left:20px}
+footer{max-width:1000px;margin:0 auto;padding:24px;color:var(--muted);font-family:Arial,sans-serif;font-size:14px}
