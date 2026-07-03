@@ -9,4 +9,5 @@ Página personal publicada con GitHub Pages.
 - Versión alternativa
 
 ## Sitio
-- https://edavidvc.github.io/davidvelz/
+- Principal: https://edavidvc.github.io/davidvelz/
+- Alternativa: https://edavidvc.github.io/davidvelz/alternativa/
