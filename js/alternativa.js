@@ -1,1 +1,1 @@
-// alternativa
+// Scripts de la página
