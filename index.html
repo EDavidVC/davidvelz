@@ -3,30 +3,132 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Presentación personal de David Velz - Desarrollador y estudiante.">
   <title>David Velz | Presentación</title>
-  <meta name="description" content="Presentación personal de David Velz, desarrollador en formación.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-  <main class="hero">
-    <p class="eyebrow">Presentación personal</p>
-    <h1>Hola, soy David Velz</h1>
-    <p>Estudiante y desarrollador en formación. Me gusta crear proyectos web útiles y claros.</p>
-    <a class="btn" href="https://github.com/EDavidVC">Ver GitHub</a>
+  <header class="hero" id="inicio">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <nav class="nav">
+      <a class="brand" href="#inicio"><span class="brand-dot"></span>David Velz</a>
+      <ul class="nav-links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#enfoque">Enfoque</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a class="nav-back" href="alternativa/">Vista alternativa</a>
+    </nav>
+
+    <div class="hero-content">
+      <div>
+        <p class="kicker">Presentación personal</p>
+        <h1>Mirando nuevos <em>horizontes</em>.</h1>
+        <p class="lead">
+          Soy David Velz, estudiante y entusiasta del desarrollo de software. Esta versión alternativa
+          de mi presentación toma inspiración en paisajes, fotografía aérea y un diseño limpio y natural.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/EDavidVC" target="_blank" rel="noopener noreferrer">Explorar GitHub</a>
+          <a class="btn btn-secondary" href="https://www.facebook.com/devdavidvelz" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Información rápida">
+        <p class="label">Perfil</p>
+        <img class="avatar-img" src="https://avatars.githubusercontent.com/u/62119168?v=4" alt="Foto de perfil de David Velz en GitHub" width="72" height="72">
+        <h2>David Velz</h2>
+        <p>Desarrollador en formación, aprendiendo y construyendo proyectos digitales con enfoque en web.</p>
+        <div class="meta">
+          <div class="meta-row"><span>Rol</span><span>Estudiante</span></div>
+          <div class="meta-row"><span>Interés</span><span>Desarrollo web</span></div>
+          <div class="meta-row"><span>GitHub</span><span>@EDavidVC</span></div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="scroll-hint">Desplázate para conocer más</div>
+  </header>
+
+  <main class="content">
+    <section class="intro" id="sobre-mi">
+      <div class="intro-image" role="img" aria-label="Paisaje natural visto desde lo alto"></div>
+      <div>
+        <p class="section-kicker">Sobre mí</p>
+        <h2>Una vista clara hacia lo que quiero construir.</h2>
+        <p>
+          Me gusta aprender tecnología, experimentar con ideas y crear proyectos que se sientan simples,
+          útiles y bien diseñados. Cada proyecto es una oportunidad para mejorar.
+        </p>
+        <p>
+          Esta página es mi presentación personal en GitHub Pages. Puedes usarla como base para mostrar tu perfil, portafolio o proyectos.
+        </p>
+        <div class="stats">
+          <div class="stat"><strong>01</strong><span>Aprendizaje</span></div>
+          <div class="stat"><strong>02</strong><span>Proyectos</span></div>
+          <div class="stat"><strong>03</strong><span>Crecimiento</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="enfoque">
+      <div class="section-header">
+        <p class="section-kicker">Enfoque</p>
+        <h2 class="section-title">Lo que me mueve.</h2>
+        <p class="section-desc">Un enfoque sencillo: aprender, crear y mejorar con cada experiencia.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M7 16l4-8 3 6 2-3 3 5"/></svg>
+          </div>
+          <h3>Explorar</h3>
+          <p>Descubrir nuevas herramientas, lenguajes y formas de resolver problemas con creatividad.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8"/><path d="M7 8h6"/></svg>
+          </div>
+          <h3>Construir</h3>
+          <p>Convertir ideas en páginas, aplicaciones y proyectos que aporten valor y sean fáciles de usar.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Evolucionar</h3>
+          <p>Mejorar constantemente mis habilidades, adoptar buenas prácticas y crecer como desarrollador.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="banner">
+        <div class="banner-bg" aria-hidden="true"></div>
+        <div class="banner-content">
+          <p class="section-kicker">Contacto</p>
+          <h2>Conectemos y creemos algo nuevo.</h2>
+          <p>
+            Visita mis perfiles para conocer mis proyectos o ponerte en contacto. Esta tarjeta digital
+            puede crecer con tu portafolio, experiencia y nuevas ideas.
+          </p>
+          <div class="banner-links">
+            <a class="btn btn-light" href="https://github.com/EDavidVC" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-ghost" href="https://www.facebook.com/devdavidvelz" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <p>© 2026 David Velz · Presentación personal en GitHub Pages.</p>
+    <p><a href="https://github.com/EDavidVC/davidvelz" target="_blank" rel="noopener noreferrer">Repositorio</a></p>
+  </footer>
   <script src="js/main.js"></script>
 </body>
 </html>
-  <section id="sobre-mi" class="section">
-    <h2>Sobre mí</h2>
-    <p>Me interesa aprender tecnología y construir soluciones digitales.</p>
-    <ul>
-      <li>Aprendizaje constante</li>
-      <li>Proyectos personales</li>
-      <li>Crecimiento profesional</li>
-    </ul>
-  </section>
-  <section id="contacto" class="section">
-    <h2>Conectemos</h2>
-    <p><a href="https://github.com/EDavidVC">GitHub</a> · <a href="https://www.facebook.com/devdavidvelz">Facebook</a></p>
-  </section>
