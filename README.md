@@ -20,7 +20,7 @@ Página de presentación personal preparada para publicarse en **GitHub Pages**.
 └── README.md
 ```
 
-## Publicar en GitHub Pages
+## Publicación en GitHub Pages
 
 1. Sube los cambios al repositorio:
    ```bash
