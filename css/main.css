@@ -428,3 +428,9 @@
       footer { flex-direction: column; text-align: center; }
     }
   
+
+/* Experimento de modo oscuro */
+@media (prefers-color-scheme: dark){
+  :root{--bg:#111815;--surface-solid:#18221d;--ink:#eef5f1;--muted:#b7c4bc;--line:rgba(238,245,241,0.12)}
+  .nav,.hero-card,.card{background:rgba(24,34,29,0.78)}
+}
