@@ -39,3 +39,6 @@ Página de presentación personal preparada para publicarse en **GitHub Pages**.
 
 - Principal: `https://edavidvc.github.io/davidvelz/`
 - Alternativa: `https://edavidvc.github.io/davidvelz/alternativa/`
+
+## Historial
+Proyecto con historial simulado de ramas y confirmaciones para práctica de Git y GitHub Pages.
